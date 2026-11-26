@@ -1,0 +1,31 @@
+{
+  "name": "Snapsort",
+  "identifier": "kr.jinwook.snapsort.source",
+  "news": [],
+  "apps": [
+    {
+      "name": "Snapsort",
+      "bundleIdentifier": "kr.jinwook.snapsort",
+      "developerName": "Snapsort",
+      "localizedDescription": "스크린샷을 기기 안에서 분류하고 글·상품은 메모로 정리해요.",
+      "iconURL": "https://raw.githubusercontent.com/jinwookqwe0-beep/snapsort-dist/main/icon.png",
+      "tintColor": "#5B7CFA",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-11-26",
+          "size": 324763,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.0/Snapsort.ipa",
+          "localizedDescription": "feat: 버전 표시, 자동 분류 켜기·끄기, 메모 공유·링크, 중복 정리, 여러 장 옮기기 (1.2.0)",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.2.0",
+      "versionDate": "2026-11-26",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.0/Snapsort.ipa",
+      "size": 324763,
+      "versionDescription": "feat: 버전 표시, 자동 분류 켜기·끄기, 메모 공유·링크, 중복 정리, 여러 장 옮기기 (1.2.0)"
+    }
+  ]
+}
