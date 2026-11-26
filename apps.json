@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "5",
+          "date": "2026-11-26",
+          "size": 349390,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.2/Snapsort.ipa",
+          "localizedDescription": "fix: 앱을 다시 열면 분류 기록을 못 읽고 처음부터 분류하던 문제 (1.2.2)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "4",
           "date": "2026-11-26",
@@ -30,11 +39,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2.1",
+      "version": "1.2.2",
       "versionDate": "2026-11-26",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.1/Snapsort.ipa",
-      "size": 347544,
-      "versionDescription": "feat: 지워도 되는 사진을 메모와 함께 보고 골라서 삭제 (1.2.1)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.2/Snapsort.ipa",
+      "size": 349390,
+      "versionDescription": "fix: 앱을 다시 열면 분류 기록을 못 읽고 처음부터 분류하던 문제 (1.2.2)"
     }
   ]
 }
