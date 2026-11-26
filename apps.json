@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "4",
+          "date": "2026-11-26",
+          "size": 347544,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.1/Snapsort.ipa",
+          "localizedDescription": "feat: 지워도 되는 사진을 메모와 함께 보고 골라서 삭제 (1.2.1)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "3",
           "date": "2026-11-26",
@@ -21,11 +30,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2.0",
+      "version": "1.2.1",
       "versionDate": "2026-11-26",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.0/Snapsort.ipa",
-      "size": 324763,
-      "versionDescription": "feat: 버전 표시, 자동 분류 켜기·끄기, 메모 공유·링크, 중복 정리, 여러 장 옮기기 (1.2.0)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.1/Snapsort.ipa",
+      "size": 347544,
+      "versionDescription": "feat: 지워도 되는 사진을 메모와 함께 보고 골라서 삭제 (1.2.1)"
     }
   ]
 }
