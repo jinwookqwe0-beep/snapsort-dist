@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "6",
+          "date": "2026-11-27",
+          "size": 349715,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.3.0/Snapsort.ipa",
+          "localizedDescription": "feat: 상품에 '지도' 분류 추가, 선택된 장소 하나만 정리 (1.3.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.2",
           "buildVersion": "5",
           "date": "2026-11-26",
@@ -39,11 +48,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2.2",
-      "versionDate": "2026-11-26",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.2.2/Snapsort.ipa",
-      "size": 349390,
-      "versionDescription": "fix: 앱을 다시 열면 분류 기록을 못 읽고 처음부터 분류하던 문제 (1.2.2)"
+      "version": "1.3.0",
+      "versionDate": "2026-11-27",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.3.0/Snapsort.ipa",
+      "size": 349715,
+      "versionDescription": "feat: 상품에 '지도' 분류 추가, 선택된 장소 하나만 정리 (1.3.0)"
     }
   ]
 }
