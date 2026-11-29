@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "11",
+          "date": "2026-11-29",
+          "size": 400050,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.1/Snapsort.ipa",
+          "localizedDescription": "fix: 드래그 선택 뒤 스크롤이 한동안 막히던 문제, 위아래 끝에서 자동 스크롤 (1.5.1)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "10",
           "date": "2026-11-29",
@@ -84,11 +93,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.5.0",
+      "version": "1.5.1",
       "versionDate": "2026-11-29",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.0/Snapsort.ipa",
-      "size": 388754,
-      "versionDescription": "feat: 꾹 눌러 사진 크게 보기, 옆으로 끌어 여러 장 한 번에 선택 (1.5.0)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.1/Snapsort.ipa",
+      "size": 400050,
+      "versionDescription": "fix: 드래그 선택 뒤 스크롤이 한동안 막히던 문제, 위아래 끝에서 자동 스크롤 (1.5.1)"
     }
   ]
 }
