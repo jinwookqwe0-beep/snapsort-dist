@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "13",
+          "date": "2026-11-29",
+          "size": 418917,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.6.0/Snapsort.ipa",
+          "localizedDescription": "feat: 사진 앱 즐겨찾기로 지정·해제, 즐겨찾기는 한꺼번에 지우기에서 제외 (1.6.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.5.2",
           "buildVersion": "12",
           "date": "2026-11-29",
@@ -102,11 +111,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.5.2",
+      "version": "1.6.0",
       "versionDate": "2026-11-29",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.2/Snapsort.ipa",
-      "size": 401899,
-      "versionDescription": "fix: 드래그 선택 중 맨 위로 튀고 자동 스크롤이 안 되던 문제 (1.5.2)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.6.0/Snapsort.ipa",
+      "size": 418917,
+      "versionDescription": "feat: 사진 앱 즐겨찾기로 지정·해제, 즐겨찾기는 한꺼번에 지우기에서 제외 (1.6.0)"
     }
   ]
 }
