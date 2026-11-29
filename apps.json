@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "10",
+          "date": "2026-11-29",
+          "size": 388754,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.0/Snapsort.ipa",
+          "localizedDescription": "feat: 꾹 눌러 사진 크게 보기, 옆으로 끌어 여러 장 한 번에 선택 (1.5.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.4.1",
           "buildVersion": "9",
           "date": "2026-11-29",
@@ -75,11 +84,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.4.1",
+      "version": "1.5.0",
       "versionDate": "2026-11-29",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.4.1/Snapsort.ipa",
-      "size": 366323,
-      "versionDescription": "fix: 사진 선택 시 옆 칸이 눌리던 문제 (1.4.1)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.5.0/Snapsort.ipa",
+      "size": 388754,
+      "versionDescription": "feat: 꾹 눌러 사진 크게 보기, 옆으로 끌어 여러 장 한 번에 선택 (1.5.0)"
     }
   ]
 }
