@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "14",
+          "date": "2026-12-02",
+          "size": 453643,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.7.0/Snapsort.ipa",
+          "localizedDescription": "feat: 첫 화면 '스크린샷' 탭(전체 최신순 + 분류 진행률), 분류 끝은 큰 분류 칩으로 정리 (1.7.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "13",
           "date": "2026-11-29",
@@ -111,11 +120,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.6.0",
-      "versionDate": "2026-11-29",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.6.0/Snapsort.ipa",
-      "size": 418917,
-      "versionDescription": "feat: 사진 앱 즐겨찾기로 지정·해제, 즐겨찾기는 한꺼번에 지우기에서 제외 (1.6.0)"
+      "version": "1.7.0",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.7.0/Snapsort.ipa",
+      "size": 453643,
+      "versionDescription": "feat: 첫 화면 '스크린샷' 탭(전체 최신순 + 분류 진행률), 분류 끝은 큰 분류 칩으로 정리 (1.7.0)"
     }
   ]
 }
