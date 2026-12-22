@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "15",
+          "date": "2026-12-22",
+          "size": 460962,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.0/Snapsort.ipa",
+          "localizedDescription": "feat: 전체 삭제는 메뉴로, 전체 격자는 분류 색 점으로, 사진 한 장 보기에 삭제·하트 버튼 (1.8.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "14",
           "date": "2026-12-02",
@@ -120,11 +129,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.7.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.7.0/Snapsort.ipa",
-      "size": 453643,
-      "versionDescription": "feat: 첫 화면 '스크린샷' 탭(전체 최신순 + 분류 진행률), 분류 끝은 큰 분류 칩으로 정리 (1.7.0)"
+      "version": "1.8.0",
+      "versionDate": "2026-12-22",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.0/Snapsort.ipa",
+      "size": 460962,
+      "versionDescription": "feat: 전체 삭제는 메뉴로, 전체 격자는 분류 색 점으로, 사진 한 장 보기에 삭제·하트 버튼 (1.8.0)"
     }
   ]
 }
