@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "18",
+          "date": "2026-12-22",
+          "size": 609720,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.9.0/Snapsort.ipa",
+          "localizedDescription": "feat: 새 첫 화면 — 검색, 새 스크린샷 한 장씩 일정·할일·보관·삭제, 글자 읽기 실패는 다시 읽기 (1.9.0)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.8.2",
           "buildVersion": "17",
           "date": "2026-12-22",
@@ -147,11 +156,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.8.2",
+      "version": "1.9.0",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.2/Snapsort.ipa",
-      "size": 488644,
-      "versionDescription": "fix: 밀어 닫아도 저장, 삭제 취소 시 화면 유지, 메모 삭제 확인창, 분류 전 사진에 삭제·하트, 탭 이름 '분류' (1.8.2)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.9.0/Snapsort.ipa",
+      "size": 609720,
+      "versionDescription": "feat: 새 첫 화면 — 검색, 새 스크린샷 한 장씩 일정·할일·보관·삭제, 글자 읽기 실패는 다시 읽기 (1.9.0)"
     }
   ]
 }
