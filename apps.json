@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.8.2",
+          "buildVersion": "17",
+          "date": "2026-12-22",
+          "size": 488644,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.2/Snapsort.ipa",
+          "localizedDescription": "fix: 밀어 닫아도 저장, 삭제 취소 시 화면 유지, 메모 삭제 확인창, 분류 전 사진에 삭제·하트, 탭 이름 '분류' (1.8.2)",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.8.1",
           "buildVersion": "16",
           "date": "2026-12-22",
@@ -138,11 +147,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.8.1",
+      "version": "1.8.2",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.1/Snapsort.ipa",
-      "size": 474641,
-      "versionDescription": "fix: 뺀 사진 재선택, 선택한 사진만 접근 시 기록 삭제, 일시 오류가 미분류로 굳는 문제, 다시 분류가 직접 고친 메모를 지우는 문제 (1.8.1)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.8.2/Snapsort.ipa",
+      "size": 488644,
+      "versionDescription": "fix: 밀어 닫아도 저장, 삭제 취소 시 화면 유지, 메모 삭제 확인창, 분류 전 사진에 삭제·하트, 탭 이름 '분류' (1.8.2)"
     }
   ]
 }
