@@ -12,6 +12,15 @@
       "tintColor": "#5B7CFA",
       "versions": [
         {
+          "version": "1.10.0",
+          "buildVersion": "19",
+          "date": "2027-01-01",
+          "size": 675488,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.10.0/Snapsort.ipa",
+          "localizedDescription": "기록 내보내기·가져오기 추가, 삭제할 때 즐겨찾기 남기기, 안내 개선과 오류 수정",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "18",
           "date": "2026-12-22",
@@ -156,11 +165,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.9.0",
-      "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.9.0/Snapsort.ipa",
-      "size": 609720,
-      "versionDescription": "feat: 새 첫 화면 — 검색, 새 스크린샷 한 장씩 일정·할일·보관·삭제, 글자 읽기 실패는 다시 읽기 (1.9.0)"
+      "version": "1.10.0",
+      "versionDate": "2027-01-01",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/snapsort-dist/releases/download/v1.10.0/Snapsort.ipa",
+      "size": 675488,
+      "versionDescription": "기록 내보내기·가져오기 추가, 삭제할 때 즐겨찾기 남기기, 안내 개선과 오류 수정"
     }
   ]
 }
